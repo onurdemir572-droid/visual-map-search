@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Visual Map Search
+
+bu harita ve arama motorunu tamamen görseldeki gibi istiyorum . nasıl yaparsan yap . % 100 aynı olacka. yaptığın çalışma ile görseldekini üst üste koyup karşılaştır her nokta ve herşey % 100 birbirinin aynısı olacak . görünüm tamamen görseldeki gibi olacak .
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7e8767af-eee9-48ae-a6b2-49c6a2bf624e).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
