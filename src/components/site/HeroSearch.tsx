@@ -15,11 +15,11 @@ import tuksallarAsset from "@/assets/sponsor-tuksallar.png.asset.json";
 import { SponsorBanner } from "./SponsorBanner";
 
 const TABS = [
-  { id: "all", label: "Tümü", width: 61 },
-  { id: "material", label: "Malzeme", width: 76 },
-  { id: "listing", label: "İlan", width: 46 },
+  { id: "all", label: "Tümü", width: 60 },
+  { id: "material", label: "Malzeme", width: 77 },
+  { id: "listing", label: "İlan", width: 47 },
   { id: "quote", label: "Teklif talebi", width: 90 },
-  { id: "service", label: "Hizmet", width: 66 },
+  { id: "service", label: "Hizmet", width: 67 },
 ] as const;
 
 type TabId = (typeof TABS)[number]["id"];
@@ -82,7 +82,7 @@ export function HeroSearch() {
         height={618}
       />
 
-      <div className="relative z-20 flex flex-col items-center px-4 pt-[77px]">
+      <div className="relative z-20 flex flex-col items-center px-4 pt-[76px]">
         <h1
           data-fit="title"
           className="text-center text-[28px] leading-[34px] font-semibold tracking-[-0.06em] text-foreground md:text-[40px] md:leading-[48px] md:whitespace-nowrap"
@@ -91,7 +91,7 @@ export function HeroSearch() {
         </h1>
         <p
           data-fit="subtitle"
-          className="mt-[6px] text-center text-[16px] leading-[20px] tracking-[-0.05em] text-subtitle"
+          className="mt-[6px] text-center text-[16.75px] leading-[20px] tracking-[-0.05em] text-subtitle"
         >
           Malzemeyi yazın; stoğunda bulunduran mağazaları il ve ilçeye göre bulun.
         </p>
@@ -99,7 +99,7 @@ export function HeroSearch() {
         <div
           role="group"
           aria-label="Arama türü"
-          className="mt-[40px] flex flex-wrap justify-center gap-[8.5px]"
+          className="mt-[41px] flex flex-wrap justify-center gap-[8px]"
         >
           {TABS.map((t) => {
             const active = t.id === tab;
@@ -128,7 +128,7 @@ export function HeroSearch() {
           className="relative mt-[12px] h-[110px] w-full max-w-[710px] rounded-[20px] bg-card shadow-card"
         >
           <Search
-            className="absolute top-[22px] left-[20px] size-[20px] text-foreground"
+            className="absolute top-[23px] left-[20px] size-[20px] text-foreground"
             strokeWidth={2.25}
           />
           <input
@@ -137,10 +137,10 @@ export function HeroSearch() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Ne arıyorsunuz? Örn. alçıpan"
             aria-label="Ne arıyorsunuz?"
-            className="absolute top-[17px] right-[20px] left-[48px] h-[30px] bg-transparent text-[19px] leading-[30px] tracking-[-0.055em] text-card-foreground outline-hidden placeholder:text-card-foreground"
+            className="absolute top-[18px] right-[20px] left-[48px] h-[30px] bg-transparent text-[19px] leading-[30px] tracking-[-0.05em] text-card-foreground outline-hidden placeholder:text-card-foreground"
           />
 
-          <div className="absolute bottom-[14px] left-[15px] flex items-center gap-[8px]">
+          <div className="absolute bottom-[13px] left-[15px] flex items-center gap-[8px]">
             <Select
               value={province}
               onValueChange={(v) => {
@@ -150,7 +150,7 @@ export function HeroSearch() {
             >
               <SelectTrigger aria-label="İl" className={`${chipClass} min-w-[106px]`}>
                 <MapPin className="size-[13px] shrink-0" strokeWidth={2} />
-                <SelectValue />
+                <SelectValue>{province === ALL ? "Tüm İller" : province}</SelectValue>
               </SelectTrigger>
               <SelectContent className="max-h-[300px]">
                 <SelectItem value={ALL}>Tüm İller</SelectItem>
@@ -165,7 +165,7 @@ export function HeroSearch() {
             <Select value={district} onValueChange={setDistrict}>
               <SelectTrigger aria-label="İlçe" className={`${chipClass} min-w-[118px]`}>
                 <Building2 className="size-[13px] shrink-0" strokeWidth={2} />
-                <SelectValue />
+                <SelectValue>{district === ALL ? "Tüm İlçeler" : district}</SelectValue>
               </SelectTrigger>
               <SelectContent className="max-h-[300px]">
                 <SelectItem value={ALL}>Tüm İlçeler</SelectItem>
@@ -181,7 +181,7 @@ export function HeroSearch() {
           <button
             type="submit"
             aria-label="Ara"
-            className="absolute right-[15px] bottom-[10px] flex size-[41px] items-center justify-center rounded-full bg-(image:--gradient-teal) text-primary-foreground shadow-go transition-transform hover:scale-105"
+            className="absolute right-[15px] bottom-[8px] flex size-[41px] items-center justify-center rounded-full bg-(image:--gradient-teal) text-primary-foreground shadow-go transition-transform hover:scale-105"
           >
             <ArrowRight className="size-[20px]" strokeWidth={2} />
           </button>

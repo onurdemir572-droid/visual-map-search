@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The home page reproduces a user-supplied reference screenshot: element sizes and offsets in `src/components/site/` are measured from it, so change them only against that reference.
+- The dotted map, sponsor panels and logo are CDN assets (`src/assets/*.asset.json`); the Selawik web font is declared with `@font-face` in `src/styles.css` pointing at its asset URLs, because package CSS font imports 404 in this build.

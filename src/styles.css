@@ -8,9 +8,30 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
-@import "@fontsource/selawik/400.css";
-@import "@fontsource/selawik/600.css";
-@import "@fontsource/selawik/700.css";
+
+@font-face {
+  font-family: "Selawik";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("/__l5e/assets-v1/1fc63161-a369-410f-ae16-4eaa0da8f466/selawik-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Selawik";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("/__l5e/assets-v1/33488783-b07f-4784-a616-6d8f98ef460a/selawik-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Selawik";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("/__l5e/assets-v1/337d9f1c-a1f6-425b-964f-50a26cefb794/selawik-700.woff2") format("woff2");
+}
 
 @custom-variant dark (&:is(.dark *));
 
